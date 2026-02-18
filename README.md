@@ -44,7 +44,7 @@ struct __attribute__((packed)) NetworkOrder {
     int32_t type;    // 0 = BUY, 1 = SELL (4 bytes)
     double  price;   // Limit Price       (8 bytes)
     int32_t amount;  // Quantity          (4 bytes)
-};
+}; ```
 ## 💻 How to Run
 
 ### Prerequisites
@@ -54,26 +54,31 @@ struct __attribute__((packed)) NetworkOrder {
 ### 1. Build the Engine
 ```bash
 g++ main.cpp -o borsa
+```
 
 ### 2. Start the Server
 ```bash
 ./borsa
+```
 
 *Output:*
 ```text
 ======================================
 🚀 HFT ENGINE v2.0 ONLINE (Port 9090)
 ======================================
+```
 
 ### 3. Run the Load Tester
 In a separate terminal:
 ```bash
 python3 bot.py
+```
 
 *Expected Server Output:*
 ```text
 [STATS] Toplam Emir: 5000 | Toplam Eslesme: 3366
 [STATS] Toplam Emir: 10000 | Toplam Eslesme: 6658
+```
 
 ## 🔮 Roadmap & Future Improvements
 
