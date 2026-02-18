@@ -44,7 +44,9 @@ struct __attribute__((packed)) NetworkOrder {
     int32_t type;    // 0 = BUY, 1 = SELL (4 bytes)
     double  price;   // Limit Price       (8 bytes)
     int32_t amount;  // Quantity          (4 bytes)
-}; ```
+}; 
+```
+
 ## 💻 How to Run
 
 ### Prerequisites
